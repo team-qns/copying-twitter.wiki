@@ -15,7 +15,7 @@ Commit messages are important, especially since Git tracks your changes and then
 
 ## 1. Commit Message Structure
 - 커밋 메세지는 제목/본문/꼬리말로 구성됩니다.
-- 타이틀은 필수로 작성하되 바디와 푸터는 옵션입니다.
+- 타이틀은 필수로 작성하되 body와 footer는 옵션입니다.
 
 
 ```
