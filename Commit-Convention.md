@@ -27,18 +27,19 @@ Commit messages are important, especially since Git tracks your changes and then
 
 
 ## 2. Type
+- `feat`: A new feature
+- `design`: A design change (css, layout, etc)
+- `fix`: A bug fix
+- `refactor`: A code change that neither fixes a bug nor adds a feature
+- `style`: Chabges that do not affect the meaning of the code (white-sopace, formatting, missing semi-colons, etc) 
+- `perf`: A code change that imroves performance  
+- `test`: Adding missing tests or correcting existing tests
+- `docs`: Documentation only changes
+- `build`: Changes that affect the build system or external dependencies (example scope: gulp, broccoli, npm)
+- `ci`: Changes to our CI configuration files and scripts (example scopes: Travis, Circle, BrowserStack, SauceLabs)
+- `chore`: Other changes that don't modify src or test files
+- `revert`: Reverts a previous commit
 
-- `fix`: a commit of the type fix patches a bug in your codebase (this correlates with PATCH in semantic versioning).
-- `feat`: a commit of the type feat introduces a new feature to the codebase (this correlates with MINOR in semantic versioning).
-- `refactor` : type for notice to code refactoring 
-- `docs` : document in repository
-- `style` : code formatting and/or style changes
-- `build` : build, moudle, package manager update
-- `chore` : misc.
-- `BREAKING CHANGE`: a commit that has a footer BREAKING CHANGE:, or appends a ! after the type/scope, introduces a breaking API change (correlating with MAJOR in semantic versioning). A BREAKING CHANGE can be part of commits of any type.
-- types other than `fix:` and `feat:` are allowed, for example @commitlint/config-conventional (based on the the Angular convention) recommends `build:`, `chore:`, `ci:`, `docs:`, `style:`, `refactor:`, `perf:`, `test:`, and others.
-- footers other than `BREAKING CHANGE: <description>` may be provided and follow a convention similar to git trailer format.
-   - `git log --format="%h %s %(trailers:key=Issue,valueonly)"` 트레일러 사용
 
 ### Example
 With BREAKING CHANGE footer
